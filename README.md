@@ -64,12 +64,16 @@ Optional, only if time allows: LoRA / QLoRA fine-tuning, MCP, Redis caching.
 - [docker-testapp](https://github.com/kaseraaryan5-star/docker-testapp): containerizing a Python app with Docker
 - [ai-content-extractor](https://github.com/kaseraaryan5-star/ai-content-extractor): ask questions about any YouTube video using Gemini
 
+## Open-source contributions
+
+- [Noggimigo (Hugging Face): add ratios_proportions lesson module](https://huggingface.co/Noggin-Labs/Noggimigo/discussions/2): merged. Added a new curriculum module to `curriculum.py` with a structured question, answer format and hint for the math tutor.
+
 ## Currently building (Phase 1)
 
 - [ ] Ask the Repo: README (9 sections) and demo link
 - [ ] LangGraph learning repo (graph state, nodes, edges, conditional routing)
 - [ ] patch-ai repo skeleton (pytest, logging, clean folder structure)
-- [ ] Open-source PR (will be listed here only once it is merged)
+- [ ] Next open-source PR (listed above only after it is merged)
 
 ## Setup
 
