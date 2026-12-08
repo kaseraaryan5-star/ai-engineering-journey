@@ -60,7 +60,6 @@ Optional, only if time allows: LoRA / QLoRA fine-tuning, MCP, Redis caching.
 
 ## Related projects
 
-- [learning-fastapi](https://github.com/kaseraaryan5-star/learning-fastapi): FastAPI endpoints (async, caching), in progress
 - [docker-testapp](https://github.com/kaseraaryan5-star/docker-testapp): containerizing a Python app with Docker
 - [ai-content-extractor](https://github.com/kaseraaryan5-star/ai-content-extractor): ask questions about any YouTube video using Gemini
 
